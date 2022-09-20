@@ -1,0 +1,2 @@
+
+Intended game systems: For my game the intended system the game is meant to be played on is any type of pc laptop or not. the reason behind this is due to the pc being one or if not the most standard hardware that people in this day of age play on and due to that accessibility we could send the game out farther to the world. The last reason is that the pc is currently the best system to play games on and can be played any where while phones could also be played anywhere the pc just has more liberties to use.
