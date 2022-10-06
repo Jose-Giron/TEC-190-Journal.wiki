@@ -1,0 +1,3 @@
+why do we animate sprites:
+
+the reason that sprites are used to animate movement is to make the game feel alive. For ensample if I had a hyper realistic sprite charterer that will make the player hyper realistic people will love the game but if the characters never move when they walk and are constantly T-poseing then the game will be bad due to the lack of emergen. The creation and animation of sprites allow game artists and developers to control characters and objects independently of the larger scene.
