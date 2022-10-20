@@ -1,4 +1,3 @@
-Journal 6:
 
 Journal 6:
 
